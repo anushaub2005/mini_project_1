@@ -1,0 +1,23 @@
+{
+  "model_name": "XGBoost",
+  "train_date": "2026-11-25T13:08:59.053157",
+  "metrics": {
+    "MAE": 7.0381,
+    "RMSE": 9.9468,
+    "R2": 0.9321,
+    "WMAPE": 0.1128
+  },
+  "feature_count": 24,
+  "train_size": 12200,
+  "test_size": 1840,
+  "split_date": "2023-10-01",
+  "other_model": {
+    "name": "RandomForest",
+    "metrics": {
+      "MAE": 7.7959,
+      "RMSE": 11.2818,
+      "R2": 0.9127,
+      "WMAPE": 0.125
+    }
+  }
+}
